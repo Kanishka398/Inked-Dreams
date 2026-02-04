@@ -1,0 +1,242 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+header{
+    font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #1e1e1e; /* blackish grey */
+    color: #ffffff;
+    box-shadow: 
+    rgba(0, 0, 0, 0.6) 0px 10px 25px,
+    rgba(0, 0, 0, 0.4) 0px 5px 10px;
+}
+.navbar-links{
+    display: flex;
+    column-gap: 20px;
+    font-size: 20px;
+    
+}  
+.nav-link a{
+    text-decoration: none;
+    color: #ffffff;
+}
+.nav-link a:hover{
+    text-decoration: underline;
+}
+.footer{
+    
+    padding: 30px;
+    background-color: #1e1e1e; /* blackish grey */
+    color: #ffffff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 
+    rgba(0, 0, 0, 0.6) 0px -10px 25px,
+    rgba(0, 0, 0, 0.4) 0px -5px 10px;
+}
+
+/*Home Page Styles*/
+/* RESET */
+
+
+/* BODY */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0b0b0b;
+  color: #ffffff;
+  font-family: "Libre Baskerville", serif;
+  padding-bottom: 120px; /* space for footer */
+}
+
+/* MAIN CONTENT LAYOUT */
+.content {
+  max-width: 1300px;
+  margin: 30px auto 10px;
+  padding: 20px;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* LEFT & RIGHT CARD SIZES */
+.content > .card:first-child {
+  flex: 3;
+}
+
+.content > .card:last-child {
+  flex: 1;
+}
+
+/* CARD BASE */
+.card {
+  background-color: #1f1f1f;
+  border-radius: 14px;
+  padding: 25px;
+  border: 1px solid #2a2a2a;
+  box-shadow: rgba(0, 0, 0, 0.65) 0px 10px 25px;
+}
+
+/* BLOG POST CARD */
+.sample-card {
+  background-color: #2a2a2a;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+/* DATE */
+.sample-card p {
+  font-size: 0.85rem;
+  color: #aaaaaa;
+  margin-bottom: 8px;
+}
+
+/* BLOG TITLE */
+.sample-card h1 {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.7rem;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+/* BLOG CONTENT */
+.sample-card h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #dddddd;
+}
+
+/* SIDEBAR */
+.card h3 {
+  font-family: "Oswald", sans-serif;
+  margin-bottom: 15px;
+  color: #cccccc;
+}
+
+/* SIDEBAR LINKS */
+.card h2 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.card a {
+  color: #ffffff;
+  text-decoration: none;
+  
+}
+
+.card a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* BUTTON */
+.form button {
+  width: 100%;
+  background-color: #00adb5;
+  border: none;
+  color: #000;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-family: "Oswald", sans-serif;
+}
+
+button:hover {
+  background-color: #02cfd8;
+}
+
+/* OUTER BOX / FORM CONTAINER */
+.outer-box {
+  max-width: 900px;
+  margin: 40px auto 50px; /* distance from header & bottom */
+  padding: 30px;
+  background-color: #1f1f1f;  /* dark card */
+  border-radius: 14px;
+  border: 1px solid #2a2a2a;
+  box-shadow: rgba(0, 0, 0, 0.6) 0px 10px 25px;
+}
+
+/* PAGE TITLE */
+.outer-box h1 {
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* FORM LABELS */
+.create-form label {
+  display: block;
+  color: #cccccc;
+  font-weight: 500;
+  margin-bottom: 8px;
+  margin-top: 15px;
+}
+
+/* FORM INPUTS */
+.create-form input[type="text"],
+.create-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #2a2a2a;
+  background-color: #2a2a2a;
+  color: #ffffff;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  resize: vertical;
+}
+
+/* PLACEHOLDER COLOR */
+.create-form input::placeholder,
+.create-form textarea::placeholder {
+  color: #888888;
+}
+
+/* SUBMIT BUTTON */
+.create-form button {
+  width: 100%;
+  background-color: #00adb5;
+  color: #000;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: "Oswald", sans-serif;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s;
+}
+
+.create-form  button:hover {
+  background-color: #02cfd8;
+}
+
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+  }
+}

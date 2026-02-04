@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inked Dreams</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Oswald:wght@200..700&family=Satisfy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <%- include('partials/header.ejs') %>
+<div class="content">
+    <div class="card">
+      <div class="sample-card">
+        <p>24/1/26, 3:15 PM</p>
+      <h1>Getting Lost Can Sometimes Be a Good Thing</h1> 
+      <h2>In a world filled with maps and GPS, getting lost feels like a failure. But sometimes, losing your way leads to unexpected discoveries. It could be a quiet street, a new café, or simply a fresh perspective. When we stop obsessing over reaching the destination quickly, the journey becomes more meaningful.
+The same idea applies to life. Not knowing exactly where you’re headed can feel uncomfortable, but it also opens space for growth. Some of the most valuable lessons come from uncertainty. Trusting the process can be just as important as planning every step.
+</h2>
+      </div> 
+      <div class="sample-card">
+        <p>15/2/26, 10:00 AM</p>
+        <h1>The Art of Mindful Living</h1>
+        <h2>In our fast-paced world, it's easy to get caught up in the rush of daily life. Mindful living is about slowing down and being present in the moment. It means paying attention to our thoughts, feelings, and surroundings without judgment. By practicing mindfulness, we can reduce stress, improve our focus, and enhance our overall well-being. Simple activities like mindful breathing, walking, or eating can help us cultivate this awareness and bring more peace into our lives.</h2>
+      </div>
+      
+      
+     <% posts.forEach(post => { %>
+     <div class="sample-card">
+      
+      <h1><%= post.title %></h1>
+      <h2><%= post.content %></h2>
+     </div>
+    
+<% }) %>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+   <div class="card">
+       <form class="form" action="/create" method="GET">
+  <button type="submit">Create Post</button>
+</form>
+
+       <h3>Recent Posts</h3>
+       <h2>Getting Lost Can Sometimes Be a Good Thing</h2>
+        <h2>The Art of Mindful Living</h2>
+        <% posts.forEach(post => { %>
+          <h2><%= post.title %></h2>
+        <% }) %>
+
+   </div>
+
+
+</div>
+    
+<%- include('partials/footer.ejs') %>
+
+</body>
+</html>
